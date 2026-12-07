@@ -1,4 +1,4 @@
-Updated on Nov 6, 2026
+Updated on Dec 7, 2026
 # COVERSHEET
 ## 1. Personal details
 |                  |                                                                                                              |
@@ -502,6 +502,7 @@ s1. Harangozó M (2021) MTA-SZTE „Lendület“ Oszcillatorikus Neuronhálózat
 | 2026–present | Frontiers in Neuroscience                                                           |
 | 2026–present | Frontiers in Neurology                                                              |
 | 2026–Present | Progress in Rehabilitation Medicine                                                 |
+| 2026–Present | Frontiers in Medicine                                                               |
 
 ## Post-publication Peer Reviews
 |             |                                              |
