@@ -1,4 +1,4 @@
-2026年 11月 6日現在
+2026年 12月 7日現在
 # 履歴および教育研究業績（curriculum vitae）
 ## 1. 個人情報・連絡先
 |              |                                                                           |
@@ -529,6 +529,7 @@
 | 2026–現在   | Frontiers in Neuroscience                                                           |
 | 2026–現在   | Frontiers in Neurology                                                              |
 | 2026–現在   | Progress in Rehabilitation Medicine                                                 |
+| 2026–現在   | Frontiers in Medicine                                                               |
 
 ### Post-publication Peer Reviews
 |             |                                              |
